@@ -1,6 +1,6 @@
 module github.com/project-midgard/midgarts
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/AllenDang/giu v0.7.0
@@ -18,7 +18,7 @@ require (
 	github.com/stretchr/testify v1.8.4
 	github.com/veandco/go-sdl2 v0.4.25
 	github.com/xlab/closer v1.1.0
-	golang.org/x/text v0.13.0
+	golang.org/x/text v0.35.0
 )
 
 require (
@@ -34,7 +34,7 @@ require (
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/sahilm/fuzzy v0.1.0 // indirect
 	github.com/xlab/android-go v0.0.0-20221014001251-3dab312ceaf9 // indirect
-	golang.org/x/image v0.12.0 // indirect
+	golang.org/x/image v0.38.0 // indirect
 	golang.org/x/sys v0.5.0 // indirect
 	gopkg.in/eapache/queue.v1 v1.1.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
